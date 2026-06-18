@@ -19,6 +19,7 @@ repos:
       - id: check-case-conflict
       - id: mixed-line-ending
         args: ['--fix=lf']
+      - id: detect-private-key
 
   # Python code formatting with black (line-length=120 per style guide)
   - repo: https://github.com/psf/black

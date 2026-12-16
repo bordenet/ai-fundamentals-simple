@@ -3,25 +3,25 @@
 -r requirements.txt
 
 # Code formatting (line-length=120)
-black>=24.1.0
-isort>=5.13.0
+black>=25.11.0
+isort>=6.1.0
 
 # Code quality and linting
-flake8>=7.0.0
+flake8>=7.3.0
 flake8-docstrings>=1.7.0
-flake8-bugbear>=24.0.0
-flake8-comprehensions>=3.14.0
-flake8-simplify>=0.21.0
-pep8-naming>=0.13.0
-pylint>=3.0.0
+flake8-bugbear>=24.12.12
+flake8-comprehensions>=3.17.0
+flake8-simplify>=0.30.0
+pep8-naming>=0.15.1
+pylint>=3.3.9
 pydocstyle>=6.3.0
 
 # Pre-commit hooks
-pre-commit>=3.5.0
+pre-commit>=4.3.0
 
 # Testing
-pytest>=8.0.0
-pytest-cov>=4.1.0
+pytest>=8.4.2
+pytest-cov>=7.1.0
 
 # Type checking
-mypy>=1.8.0
+mypy>=1.19.1
